@@ -1,0 +1,9 @@
+# audrey-roussel/sock-cron-gauge
+.idea/
+.env.local
+tmp/
+*.bak
+*.swo
+.cache/
+*.log
+.DS_Store
