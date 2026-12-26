@@ -1,0 +1,1 @@
+Reads crontab diff events from a local UNIX socket for tmux ops panes and emits line-buffered Prometheus metric lines for scraping.
